@@ -18,8 +18,8 @@ Las siguientes versiones llegan solas: Qmod te avisa y tú decides cuándo actua
 - No pide tu cuenta ni tu contraseña. Tus partidas, notas y grabaciones se quedan en tu PC.
 - Se conecta a internet para consultar estadísticas (OP.GG), imágenes y datos de Riot (Data Dragon, CommunityDragon) y versiones nuevas (GitHub).
 
-## Créditos
+## Licencias
 
-Basado en [QueryLoL](https://github.com/ishtartec/query-lol-desktop), de Sergio Rodriguez, con licencia MIT. La licencia viene dentro de la app, en la carpeta `licencias`.
+Las licencias del software incluido vienen dentro de la app, en la carpeta `licencias`.
 
 Qmod isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
